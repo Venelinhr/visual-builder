@@ -2,7 +2,7 @@
 
 [![Demo of the Visual builder](docs/demo.gif)](https://venelinhr.github.io/visual-builder-live/demo.mp4)
 
-▶ [Watch the full video](https://venelinhr.github.io/visual-builder-live/demo.mp4) · [Open the builder](https://venelinhr.github.io/visual-builder-live/)
+[Watch the full video](https://venelinhr.github.io/visual-builder-live/demo.mp4) · [Open the builder](https://venelinhr.github.io/visual-builder-live/)
 
 # Visual builder
 
