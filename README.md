@@ -25,6 +25,17 @@
 - Keys and panels that feel familiar if you know Figma.
 - Free.
 
+## Already tested
+
+We tested the builder in custom setups with:
+
+- **AI chat agents**: ask in words, and the builder changes the design
+- **Design systems**: your own colors, text styles and rules
+- **Component libraries**: real components to drag into a frame
+- **Other custom needs**
+
+These are not part of the live version.
+
 ## What you can do
 
 - Frames, shapes, lines, text and pictures
