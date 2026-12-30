@@ -6,6 +6,30 @@
 
 **A free Figma alternative for UI and visual designers. Just open it and run it in your browser.**
 
+## Features
+
+- Frames, shapes, lines, text and pictures
+- Auto layout, groups, layers and alignment
+- Fill, stroke, shadows and other effects
+- Ready parts: wireframe stencils, labels, arrows, mouse and finger
+- Click prototype with Play
+- Dev mode: sizes, colors and CSS
+- Export to PNG, JPG, PDF and ZIP
+- Light and dark mode
+
+## Already tested
+
+We tested the builder in custom setups with:
+
+- **AI chat agents**: ask in words, and the builder changes the design
+- **Design systems**: your own colors, text styles and rules
+- **Component libraries**: real components to drag into a frame
+- **Other custom needs**
+
+These are not part of the live version.
+
+## Demo
+
 [![Demo of the Visual builder](docs/demo.gif)](https://venelinhr.github.io/visual-builder-live/demo.mp4)
 
 ▶ [Watch the full video](https://venelinhr.github.io/visual-builder-live/demo.mp4) · [Open the builder](https://venelinhr.github.io/visual-builder-live/)
@@ -24,28 +48,6 @@
 - Your files stay in your browser. Nothing goes to a server.
 - Keys and panels that feel familiar if you know Figma.
 - Free.
-
-## Already tested
-
-We tested the builder in custom setups with:
-
-- **AI chat agents**: ask in words, and the builder changes the design
-- **Design systems**: your own colors, text styles and rules
-- **Component libraries**: real components to drag into a frame
-- **Other custom needs**
-
-These are not part of the live version.
-
-## What you can do
-
-- Frames, shapes, lines, text and pictures
-- Auto layout, groups, layers and alignment
-- Fill, stroke, shadows and other effects
-- Ready parts: wireframe stencils, labels, arrows, mouse and finger
-- Click prototype with Play
-- Dev mode: sizes, colors and CSS
-- Export to PNG, JPG, PDF and ZIP
-- Light and dark mode
 
 ## What it does not do
 
